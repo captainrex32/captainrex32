@@ -1,7 +1,7 @@
 
   <!-- Header -->
 <p align="center">
-  <img src="https://vault.pictures/p/b10e42db765548ef8241582081d1ea1c" alt="Chayan" width="200" height="200">
+  <a href="https://ibb.co/CKpWLVLs"><img src="https://i.ibb.co/N2g7RWRn/IMG-20261205-140005807-HDR.jpg" alt="IMG-20261205-140005807-HDR" border="0" /></a>" 
 </p>
 
 <!-- Introduction -->
